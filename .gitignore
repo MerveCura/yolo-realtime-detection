@@ -1,0 +1,17 @@
+# Python'un otomatik oluşturduğu cache klasörü
+__pycache__/
+
+# Derlenmiş Python bytecode dosyaları
+*.pyc
+
+# Sanal ortam (virtual environment)
+.venv/
+
+# Ortam değişkenleri (API key vb. gizli bilgiler)
+.env
+
+# YOLO'nun çıktı aldığı klasör (tahmin sonuçları, videolar, loglar)
+runs/
+
+# YOLO model ağırlıkları (çok büyük dosyalar)
+*.pt
